@@ -1,0 +1,319 @@
+.welcome-container {
+    min-height: 100vh;
+    width: 100%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 30px 20px;
+    box-sizing: border-box;
+
+    background:
+        radial-gradient(
+            circle at 10% 20%,
+            rgba(124, 58, 237, 0.15),
+            transparent 35%
+        ),
+        radial-gradient(
+            circle at 90% 80%,
+            rgba(236, 72, 153, 0.14),
+            transparent 35%
+        ),
+        #f8f8fc;
+}
+
+.welcome-container.pc{
+    background-image: url("../img/pc/Horizantal.png");
+    background-size: 100% 100%; 
+}
+
+.welcome-container.phone{
+    background-image: url("../img/phone/Vertical.png")
+
+}
+
+/* =========================
+   CARD
+========================= */
+
+.welcome-card {
+    width: 100%;
+    max-width: 520px;
+
+    padding: 50px 45px;
+
+    text-align: center;
+
+    background: rgba(255, 255, 255, 0.95);
+
+    border: 1px solid rgba(255, 255, 255, 0.8);
+
+    border-radius: 28px;
+
+    box-shadow:
+        0 25px 70px rgba(30, 27, 75, 0.10),
+        0 5px 20px rgba(30, 27, 75, 0.05);
+
+    box-sizing: border-box;
+
+    animation: welcomeAppear 0.7s ease forwards;
+}
+
+
+/* =========================
+   ICON
+========================= */
+
+.welcome-icon {
+    width: 75px;
+    height: 75px;
+
+    margin: 0 auto 20px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background: linear-gradient(
+        135deg,
+        #6366f1,
+        #8b5cf6
+    );
+
+    color: white;
+
+    font-size: 32px;
+    font-weight: 800;
+
+    box-shadow:
+        0 12px 30px rgba(99, 102, 241, 0.30);
+
+    animation: iconPop 0.6s ease 0.2s both;
+}
+
+
+/* =========================
+   SMALL TEXT
+========================= */
+
+.welcome-small {
+    display: block;
+
+    margin-bottom: 10px;
+
+    color: #7c3aed;
+
+    font-size: 13px;
+    font-weight: 700;
+
+    text-transform: uppercase;
+
+    letter-spacing: 1.5px;
+}
+
+
+/* =========================
+   TITLE
+========================= */
+
+.welcome-card h1 {
+    margin: 0 0 15px;
+
+    color: #111827;
+
+    font-size: 34px;
+    line-height: 1.2;
+
+    font-weight: 800;
+}
+
+
+.welcome-card h1 span {
+    background: linear-gradient(
+        135deg,
+        #6366f1,
+        #a855f7,
+        #ec4899
+    );
+
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+
+/* =========================
+   DESCRIPTION
+========================= */
+
+.welcome-card > p {
+    max-width: 420px;
+
+    margin: 0 auto 25px;
+
+    color: #6b7280;
+
+    font-size: 16px;
+
+    line-height: 1.7;
+}
+
+
+/* =========================
+   MESSAGE
+========================= */
+
+.welcome-message {
+    display: flex;
+    align-items: flex-start;
+
+    gap: 12px;
+
+    margin: 25px 0;
+
+    padding: 18px;
+
+    text-align: left;
+
+    background: #f8f7ff;
+
+    border: 1px solid #ede9fe;
+
+    border-radius: 16px;
+}
+
+
+.welcome-message > span {
+    font-size: 22px;
+}
+
+
+.welcome-message p {
+    margin: 0;
+
+    color: #4b5563;
+
+    font-size: 14px;
+
+    line-height: 1.6;
+}
+
+
+/* =========================
+   BUTTON
+========================= */
+
+.welcome-button {
+    width: 100%;
+
+    padding: 15px 20px;
+
+    border: none;
+    border-radius: 13px;
+
+    background: linear-gradient(
+        135deg,
+        #6366f1,
+        #7c3aed
+    );
+
+    color: white;
+
+    font-size: 15px;
+    font-weight: 700;
+
+    cursor: pointer;
+
+    box-shadow:
+        0 10px 25px rgba(99, 102, 241, 0.25);
+
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease,
+        filter 0.2s ease;
+}
+
+
+.welcome-button:hover {
+    transform: translateY(-2px);
+
+    filter: brightness(1.05);
+
+    box-shadow:
+        0 15px 30px rgba(99, 102, 241, 0.30);
+}
+
+
+.welcome-button:active {
+    transform: translateY(0);
+}
+
+
+/* =========================
+   ANIMATIONS
+========================= */
+
+@keyframes welcomeAppear {
+    from {
+        opacity: 0;
+        transform: translateY(25px) scale(0.97);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+
+@keyframes iconPop {
+    from {
+        opacity: 0;
+        transform: scale(0.5);
+    }
+
+    70% {
+        transform: scale(1.1);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 600px) {
+
+    .welcome-container {
+        padding: 20px 15px;
+    }
+
+    .welcome-card {
+        padding: 38px 24px;
+
+        border-radius: 22px;
+    }
+
+    .welcome-icon {
+        width: 65px;
+        height: 65px;
+
+        font-size: 27px;
+    }
+
+    .welcome-card h1 {
+        font-size: 28px;
+    }
+
+    .welcome-card > p {
+        font-size: 15px;
+    }
+}
