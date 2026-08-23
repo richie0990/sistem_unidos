@@ -1,0 +1,313 @@
+
+
+
+
+   
+
+
+/* =========================
+   CONTENEDOR PRINCIPAL
+========================= */
+
+.container {
+    min-height: 100vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 20px;
+    box-sizing: border-box;
+
+    background:
+        radial-gradient(circle at top left, rgba(99, 102, 241, 0.15), transparent 35%),
+        radial-gradient(circle at bottom right, rgba(236, 72, 153, 0.12), transparent 35%),
+        #f6f7fb;
+    background-image: url("../img/pc/Horizantal.png");
+    background-size: 100% 100%; 
+
+    
+}
+
+
+/* =========================
+   LOGO
+========================= */
+
+
+
+
+/* =========================
+   CARD
+========================= */
+
+.card {
+    width: 100%;
+    max-width: 300px;
+    padding: 20px;
+
+    background: rgba(255, 255, 255, 0.877);
+
+    border: 1px solid rgba(255, 255, 255, 0.8);
+
+    border-radius: 24px;
+
+    box-shadow:
+        0 20px 60px rgba(15, 23, 42, 0.10),
+        0 5px 15px rgba(15, 23, 42, 0.05);
+
+    backdrop-filter: blur(5px);
+    font-weight: bold;
+    font-size:rem;    
+    
+}
+
+
+/* =========================
+   FORM
+========================= */
+
+.card form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+
+/* =========================
+   LABELS
+========================= */
+
+.card label {
+    display: block;
+ 
+ 
+   
+    margin-bottom: 8px;
+
+    color: #374151;
+
+    font-size: 15px;
+    font-weight: bold;
+
+    letter-spacing: 0.1px;
+}
+
+
+/* =========================
+   INPUTS
+========================= */
+
+.card input {
+    width: 100%;
+    text-align:center;
+    padding: 14px 16px;
+
+    box-sizing: border-box;
+
+    border: 1px solid #05050570;
+    border-radius: 12px;
+
+    outline: none;
+
+    background: #f9fafb;
+
+    color: #111827;
+
+    font-size: 15px;
+
+    transition:
+        border-color 0.2s ease,
+        box-shadow 0.2s ease,
+        background 0.2s ease,
+        transform 0.2s ease;
+}
+
+
+.card input::placeholder {
+    color: #9ca3af;
+}
+
+
+.card input:hover {
+    background: #ffffff;
+}
+
+
+.card input:focus {
+    background: #ffffff;
+
+    border-color: #6366f1;
+
+    box-shadow:
+        0 0 0 4px rgba(99, 102, 241, 0.10);
+
+    transform: translateY(-1px);
+}
+
+
+/* =========================
+   REDES SOCIALES
+========================= */
+
+.c-btns {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+    margin-top: 8px;
+    padding-top: 8px
+}
+
+
+.c-btns > div {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+    
+}
+
+
+.c-btns a {
+    
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+   align-items: center;
+
+    min-height: 42px;
+
+    padding: 9px 12px;
+
+    box-sizing: border-box;
+
+    border-radius: 10px;
+
+    background: #f8fafc;
+
+    border: 1px solid #e5e7eb;
+
+    color: #374151;
+
+    font-size: 12px;
+    font-weight: 600;
+
+    text-decoration: none;
+
+    transition:
+        transform 0.2s ease,
+        background 0.2s ease,
+        border-color 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+
+.c-btns a svg {
+    font-size: 18px;
+
+    flex-shrink: 0;
+}
+
+
+.c-btns a:hover {
+    transform: translateY(-2px);
+
+    background: #ffffff;
+
+    border-color: #d1d5db;
+
+    box-shadow:
+        0 6px 15px rgba(15, 23, 42, 0.08);
+}
+
+
+/* Instagram */
+
+.c-btns a:first-child {
+    color: #d946ef;
+}
+
+
+/* YouTube */
+
+.c-btns a:nth-child(2) {
+    color: #ef4444;
+}
+.c-btns a.clicked{
+    border:3px solid #49f97b;
+}
+
+/* =========================
+   BOTÓN REGISTRAR
+========================= */
+
+.card button {
+    width: 100%;
+
+    margin-top: 8px;
+
+    padding: 15px 20px;
+
+    border: none;
+    border-radius: 12px;
+
+    background: linear-gradient(
+        135deg,
+        #6366f1,
+        #7c3aed
+    );
+
+    color: white;
+
+    font-size: 15px;
+    font-weight: 700;
+
+    letter-spacing: 0.2px;
+
+    cursor: pointer;
+
+    box-shadow:
+        0 10px 25px rgba(99, 102, 241, 0.25);
+
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease,
+        filter 0.2s ease;
+}
+
+.card button:hover {
+    
+    transform: translateY(-2px);
+
+    filter: brightness(1.05);
+
+    box-shadow:
+        0 14px 30px rgba(99, 102, 241, 0.30);
+}
+
+
+.card button:active {
+    transform: translateY(0);
+    
+}
+
+
+
+
+/* =========================
+   RESPONSIVE - TELÉFONO
+========================= */
+
+@media (max-width: 600px) {
+
+    .container {
+        
+        background-image: url("../img/phone/Vertical.png");
+        background-size: 100% 100%;
+        align-items: center;
+        margin: 0;
+        padding: 0;
+    }
+
+   
+}
+
+
