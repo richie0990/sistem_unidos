@@ -155,7 +155,7 @@
 .contenedor-table{
     margin: auto;
     width: 80vw;
-    background-color: #ffffffad;
+    background-color: rgba(255, 255, 255, 0.877);;
     min-height: 50vh;
     display: flex;
     flex-direction: column;
@@ -189,12 +189,12 @@ border: 1px solid black;
 
 .contenedor-table > div.c-btns-preview{
   position: absolute;
-  top:75%;
-  left: 12%;
+  top:79%;
+  left: 12.2%;
   width: 80%;
   cursor: pointer;
   display: flex;
-  gap: 10%;
+  gap: 20%;
   justify-content: center;
  
   
@@ -207,13 +207,13 @@ border: 1px solid black;
 /* header */
 /* Header principal */
 .app-header {
-  width: 100%;
+  width: 27%;
   background: #0f172a;
   border-bottom: 1px solid #1e293b;
   box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
   position: absolute;
   top: 0;
-  left: 0;
+  left: 36.4%;
 }
 
 /* Navegación */
@@ -227,7 +227,7 @@ border: 1px solid black;
 .nav-list {
   display: flex;
   align-items: center;
-  gap: 10px;
+  gap: 84px;
   margin: 0;
   padding: 0;
   list-style: none;
@@ -240,7 +240,7 @@ border: 1px solid black;
   background: transparent;
   color: #94a3b8;
 
-  padding: 10px 16px;
+  padding: 10px 23.8px;
   border-radius: 8px;
 
   font-size: 14px;
@@ -295,11 +295,11 @@ border: 1px solid black;
 
 /* prevewww nav */
 .c-preview{
-  width: 17px;
+  width: 22px;
   margin: auto;
   height: 20px;
  position: absolute;
- left: 51.2%;
+ left: 51.4%; 
  bottom: 0;
   display: flex;
   align-items: center;
@@ -319,7 +319,7 @@ border: 1px solid black;
   transition: margin 0.3s ease-in-out;
 }
 .preview > div{
-  width: 15px;
+  width: 17px;
   height: 15px;
   border: 1px solid green;
   border-radius: 50%;
