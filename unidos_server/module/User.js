@@ -18,6 +18,10 @@ const getUserModel = async () => {
             city: {
                 type: String,
                 required: true,
+            },
+            _UIP:{
+                type:String,
+                required:true
             }
         })
         userModel = mongoose.model("Users", schema);
