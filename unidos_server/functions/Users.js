@@ -21,8 +21,7 @@ export const setUser = async (req,res) => {
 
         await getDb();
         const res_users = await getUserModel()
-        const count = res_users.res.countDocuments()
-        data.ID= count+1
+       data.ID=1233
         const user = await res_users.res.create(data)
         user.save()
         return res.status(200).json({res:"Regitrado Correctamente..!"})
