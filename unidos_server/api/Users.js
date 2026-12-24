@@ -1,6 +1,6 @@
 import { cors } from "../functions/cors.js";
-const CODIGO_ELIMINAR = 1960
 import { getUser, setUser,setDeleteUse } from "../functions/Users.js"
+const CODIGO_ELIMINAR = 1960
 export default async function handler(req,res){
     await cors(req,res)
     if (req.method === "OPTIONS") {
@@ -14,6 +14,7 @@ export default async function handler(req,res){
     }
 
     if(req.method === "DELETE"){
+      
       if(req.CODIGO === CODIGO_ELIMINAR ){
         return await setDeleteUse(req,res)
       }
